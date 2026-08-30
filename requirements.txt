@@ -1,0 +1,4 @@
+pymupdf
+arxiv
+streamlit
+python-dotenv
